@@ -9,7 +9,7 @@ const portfolio = {
         "nome": "Joao Pedro",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "foto": "./avatar-placeholder.png",
         "links": [
             {
                 "rotulo": "GitHub",
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Sou um jovem que busco sempre aprender coisas novas e em busca de desafios, procurando sempre o novo!"
         },
         {
             "id": "habilidades",
@@ -36,7 +36,11 @@ const portfolio = {
                 "HTML & CSS",
                 "JavaScript",
                 "Git & GitHub",
-                "Lógica de Programação"
+                "Lógica de Programação",
+                "Tocar bateria",
+                "Tocar violão",
+                "Tocar teclado",
+                "Cantar"
             ]
         },
         {
@@ -60,7 +64,7 @@ const portfolio = {
                         "JavaScript",
                         "API"
                     ],
-                    "link": "#"
+                    "link": "https://github.com/Moreninho-pixe/LabSoftUseCase/blob/main/.gitignore"
                 }
             ]
         }
